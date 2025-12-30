@@ -11,8 +11,8 @@ import lombok.AllArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Entity
-public class Order {
+@Entity(name = "OrderTable")
+public class OrderTable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) 
     private Long id;
